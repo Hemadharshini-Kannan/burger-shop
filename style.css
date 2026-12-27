@@ -1,0 +1,489 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.nav {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: brown;
+}
+.nav h2{
+    font-weight: bolder;
+    font-style: italic;
+}
+.nav a{
+    text-decoration: none;
+    gap: 5px;
+    color: black;
+}
+.main{
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+    
+}
+.main img{
+    height: 500px;
+    width: 1550px;
+     object-fit: cover;
+     display: block;
+}
+.main h6{
+ position: absolute;
+ top: 50px;
+ left: 50px;
+ color: black;
+ font-size: 40px;
+ }
+.main h1{
+ position: absolute;
+ top: 100px;
+ left: 50px;
+ color: black;
+ font-size:50px;
+ font-weight: bold;
+ font-style: italic;
+}
+.main span{
+    color: brown;
+}
+.main h5{
+ position: absolute;
+ top: 250px;
+ left: 50px;
+ color: black;
+ font-size: 20px;
+}
+@media screen and (max-width: 768px) {
+
+    .nav {
+        padding: 15px 10px;
+        justify-content: space-around;
+    }
+
+    .nav h2 {
+        font-size: 20px;
+    }
+
+    .nav a {
+        font-size: 13px;
+    }
+
+    .main {
+        height: 450px;
+        width: 100%;
+    }
+
+    .main img {
+        width: 100%;
+        height: 450px;
+        object-fit: cover;
+    }
+
+    .main h6 {
+        top: 50px;
+        left: 25px;
+        font-size: 30px;
+    }
+
+    .main h1 {
+        top: 100px;
+        left: 25px;
+        font-size: 35px;
+    }
+
+    .main h5 {
+        top: 250px;
+        left: 25px;
+        font-size: 16px;
+    }
+
+}
+.menu{
+   text-align: center;
+   padding: 20px 10px;
+
+}
+.menu h1{
+    font-size: 40px;
+    color: brown;
+}
+.menu p{
+    font-size: 40px;
+    font-style: italic;
+}
+.food{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+.card{
+    border: 2px solid gray;
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+
+    margin-bottom: 30px;
+}
+.card img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+.card button{
+      margin-left: 50px;
+      border-radius: 20px;
+      background-color: brown;
+}
+@media (max-width: 768px) {
+
+    .menu {
+        padding: 15px 10px;
+        text-align: center;
+    }
+
+    .menu h1 {
+        font-size: 30px;
+    }
+
+    .menu p {
+        font-size: 15px;
+        padding: 0 15px;
+    }
+
+    .food {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card {
+        width: 90%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .card button {
+        margin-left: 0;
+        margin-bottom: 15px;
+    }
+
+}
+.about{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background-color: bisque;
+}
+.aboutimg img{
+    width: 380px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.aboutcon{
+    width: 48%;
+}
+.aboutcon h2{
+    font-size: 50px;
+    color: brown;
+}
+.aboutcon p{
+    font-size: 16px;
+    padding-right: 20px;
+
+}
+.features{
+    display: flex;
+    margin-top: 50px;
+    padding-right: 600px;
+    gap: 10px;
+}
+@media (max-width: 768px) {
+
+    .about {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .aboutimg {
+        width: 100%;
+    }
+
+    .aboutimg img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+    }
+
+    .aboutcontent {
+        width: 100%;
+        text-align: center;
+    }
+
+    .aboutcon h2 {
+        font-size: 28px;
+        justify-content: center;
+    }
+
+    .aboutcon p {
+        font-size: 15px;
+        padding-right: 0;
+        line-height: 1.7;
+    }
+
+    .features {
+        display: flex;
+        margin-top: 30px;
+        padding-right: 0;
+        gap: 10px;
+        justify-content: space-between;
+    }
+
+    .feature {
+        width: 33%;
+    }
+
+    .abouticon {
+        width: 45px;
+        height: 45px;
+        margin: auto;
+    }
+
+}
+/* Contact Section */
+
+.contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 40px 9%;
+    background: #f8f6f2;
+
+    border-top: 1px solid #eee;
+}
+
+
+/* Contact Info */
+
+.contact-info {
+    width: 40%;
+}
+
+.contact-info h2 {
+    font-size: 30px;
+    color: brown;
+    font-family: cursive;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+.contact-info h2 span {
+    width: 38px;
+    height: 2px;
+    background: #d6a54c;
+    display: inline-block;
+}
+
+
+/* Contact Details */
+
+.contact-details p {
+    font-size: 15px;
+    color: #555;
+
+    margin: 14px 0;
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.contact-details i {
+    font-size: 20px;
+    color: brown;
+    width: 20px;
+}
+
+
+/* Contact Form */
+
+.contact-form {
+    width: 48%;
+}
+
+.input-row {
+    display: flex;
+    gap: 12px;
+}
+
+.input-row input {
+    width: 50%;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+
+    padding: 10px 12px;
+
+    border: 1px solid #ddd;
+    border-radius: 5px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    margin-bottom: 10px;
+}
+
+.contact-form textarea {
+    height: 80px;
+    resize: none;
+}
+
+
+/* Button */
+
+.contact-form button {
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+    border-radius: 20px;
+
+    background: brown;
+    color: white;
+
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #6b3822;
+}
+@media screen and (max-width: 768px) {
+
+    .contact {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 40px 20px;
+
+        gap: 35px;
+    }
+
+
+    /* Contact Info */
+
+    .contact-info {
+        width: 100%;
+    }
+
+    .contact-info h2 {
+        font-size: 27px;
+    }
+
+    .contact-details p {
+        font-size: 14px;
+    }
+
+
+    /* Contact Form */
+
+    .contact-form {
+        width: 100%;
+    }
+
+
+    /* Name + Email */
+
+    .input-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .input-row input {
+        width: 100%;
+    }
+
+
+    .contact-form input,
+    .contact-form textarea {
+        box-sizing: border-box;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+
+    .contact-form textarea {
+        height: 120px;
+    }
+
+
+    /* Button */
+
+    .contact-form button {
+        padding: 13px;
+        border-radius: 25px;
+    }
+
+}
+.footer {
+    background-color: brown;
+    color: white;
+    padding: 25px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #f4b942;
+}
+
+.footer p {
+    font-size: 13px;
+    font-style: italic;
+}
+
+.social {
+    display: flex;
+    gap: 20px;
+    font-size: 25px;
+}
+@media (max-width: 768px) {
+
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+}
+
+
+
+    
